@@ -17,7 +17,7 @@ public class HelloServlet extends HttpServlet {
             throws ServletException, IOException {
         
         response.setContentType("text/html;charset=UTF-8");
-
+        System.out.println("Tonga teto ah tao amle .jar creer ! ");
         // Récupération de l’URL complète
         String urlComplete = request.getRequestURL().toString();
         String uri = request.getRequestURI();
